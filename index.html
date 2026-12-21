@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨線報單</title>
+<style>
+body{font-family:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#0f1115;color:#e8eaed;margin:0;padding:16px}
+h1{font-size:22px;margin:4px 0}.sub{color:#9aa0a6;font-size:13px;margin-bottom:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{background:#1c1f26;color:#e8eaed;border:1px solid #333;border-radius:999px;padding:6px 14px;font-size:14px}
+.tabs button.on{background:#e8eaed;color:#111}
+.card{background:#171a21;border-left:4px solid #888;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.55}
+.card.long{border-color:#2ecc71}.card.short{border-color:#e74c3c}
+.t{font-weight:700;font-size:16px}.muted{color:#9aa0a6}.warn{color:#f1c40f;font-size:13px;margin-top:16px}
+</style></head><body>
+<h1>🐶 墨線報單</h1>
+<div class="sub" id="updated">載入中…</div>
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+<div class="warn">⚠️ 技術分析參考，不保證獲利。等回踩/反彈進場區再進，不要追價；未成交先到 TP1 就取消掛單；止損一定要掛。小幣倉位減半、槓桿 ≤3x。</div>
+<script>
+const TF=[["short-15m","15分鐘"],["short-1h","1小時"],["long-4h","4小時"],["long-1d","日線"]];
+let data=null,cur="short-1h";
+const fmt=n=>n>=100?n.toFixed(2):n>=1?n.toFixed(3):n>=0.01?n.toFixed(5):n.toPrecision(4);
+function render(){
+ document.querySelectorAll("#tabs button").forEach(b=>b.className=b.dataset.k===cur?"on":"");
+ const arr=(data.qualified[cur]||[]);
+ document.getElementById("list").innerHTML=arr.length?arr.map(s=>{
+  const long=s.side==="long";
+  const tps=s.takeProfits.map(t=>fmt(t.price)+"("+Math.round(t.fraction*100)+"%)").join(" / ");
+  return `<div class="card ${long?"long":"short"}">
+   <div class="t">${long?"🟢":"🔴"} ${s.symbol.replace("USDT","")} ${long?"做多":"做空"} <span class="muted">${s.tier==="major"?"主流":"小幣"}｜掃描價 ${fmt(s.price)}</span></div>
+   <div>進場 <b>${fmt(s.entryLow)}–${fmt(s.entryHigh)}</b>｜止損 <b>${fmt(s.stop)}</b></div>
+   <div>TP ${tps}</div>
+   <div class="muted">加權約 1:${s.cappedWeightedRr.toFixed(2)}｜回測勝率 ${(s.backtestWinRate*100).toFixed(1)}% 期望 +${s.backtestExpectancyR.toFixed(3)}R</div>
+  </div>`}).join(""):'<div class="muted">這個週期目前沒有合格訊號。</div>';
+}
+fetch("signals.json?t="+Date.now()).then(r=>r.json()).then(d=>{
+ data=d;
+ document.getElementById("updated").textContent="最後更新："+new Date(d.checkedAt).toLocaleString("zh-TW",{hour12:false})+"（每15分鐘自動同步）";
+ const tabs=document.getElementById("tabs");
+ TF.forEach(([k,label])=>{const b=document.createElement("button");b.textContent=label+" "+(d.qualified[k]||[]).length;b.dataset.k=k;b.onclick=()=>{cur=k;render()};tabs.appendChild(b)});
+ render();
+}).catch(e=>{document.getElementById("updated").textContent="載入失敗，請稍後重新整理。"});
+</script></body></html>
