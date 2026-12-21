@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-21T15:08:00+08:00",
+ "checkedAt": "2026-12-21T15:24:32+08:00",
  "qualified": {
   "short-15m": [
    {
     "symbol": "TAOUSDT",
     "side": "long",
-    "price": 170.3,
+    "price": 169.9,
     "entryLow": 169.4693,
     "entryHigh": 169.615,
     "entryMid": 169.54215,
@@ -50,51 +50,155 @@
     "chanClassExpectancyR": 1.139390837101742,
     "invalidation": "K 線收盤跌破 168.20，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 0.4403992953611286,
-    "changePct": -2.407,
-    "spreadPct": 0.05873715124817782
+    "atrPct": 0.4414361389052384,
+    "changePct": -2.58,
+    "spreadPct": 0.05887547836325834
    }
   ],
   "short-1h": [
    {
+    "symbol": "PROMUSDT",
+    "side": "short",
+    "price": 3.7,
+    "entryLow": 3.76986,
+    "entryHigh": 3.788208,
+    "entryMid": 3.779034,
+    "stop": 3.818,
+    "tp1": 3.698382000000001,
+    "weightedRr": 2.825529949186483,
+    "cappedWeightedRr": 2.787404403839255,
+    "takeProfits": [
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.4,
+      "level": 1,
+      "price": 3.698382000000001,
+      "rr": 2.0698044449006843
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 3.664314,
+      "rr": 2.944105117281749
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 3.64728,
+      "rr": 3.381255453472282
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.1,
+      "level": 4,
+      "price": 3.608314,
+      "rr": 4.381255453472281
+     }
+    ],
+    "backtestWinRate": 0.46540880503144655,
+    "backtestExpectancyR": 0.1911601961374937,
+    "backtestTrades": 159,
+    "scoreBucketExpectancyR": 0.4166137522171266,
+    "chanClassExpectancyR": 0.013294704481806786,
+    "invalidation": "K 線收盤站上 3.8180，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "tier": "small",
+    "atrPct": 1.424710424710422,
+    "changePct": -4.071,
+    "spreadPct": 0.05406866720735939
+   },
+   {
+    "symbol": "INITUSDT",
+    "side": "long",
+    "price": 0.32972,
+    "entryLow": 0.30930899999999995,
+    "entryHigh": 0.3147861,
+    "entryMid": 0.31204754999999995,
+    "stop": 0.30417825,
+    "tp1": 0.33371124,
+    "weightedRr": 3.329280622164636,
+    "cappedWeightedRr": 3.238198442046962,
+    "takeProfits": [
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.4,
+      "level": 1,
+      "price": 0.33371124,
+      "rr": 2.752937364187432
+     },
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 0.33709446000000004,
+      "rr": 3.1828637871221317
+     },
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 0.34282298,
+      "rr": 3.9108218011767466
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.1,
+      "level": 4,
+      "price": 0.35069227999999997,
+      "rr": 4.910821801176747
+     }
+    ],
+    "backtestWinRate": 0.4122137404580153,
+    "backtestExpectancyR": 0.08882313500047485,
+    "backtestTrades": 131,
+    "scoreBucketExpectancyR": 0.26343568227772984,
+    "chanClassExpectancyR": 0.5179029041853309,
+    "invalidation": "K 線收盤跌破 0.3042，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
+    "tier": "small",
+    "atrPct": 4.178220481447468,
+    "changePct": 11.986,
+    "spreadPct": 0.05457687759619583
+   },
+   {
     "symbol": "INJUSDT",
     "side": "long",
-    "price": 5.032,
+    "price": 5.046,
     "entryLow": 5.0185135,
-    "entryHigh": 5.023675,
-    "entryMid": 5.02109425,
+    "entryHigh": 5.031375000000001,
+    "entryMid": 5.024944250000001,
     "stop": 4.982,
     "tp1": 5.073333,
-    "weightedRr": 2.8151574400327655,
-    "cappedWeightedRr": 2.460840788607026,
+    "weightedRr": 2.4708830343992036,
+    "cappedWeightedRr": 2.285049220792045,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 5.073333,
-      "rr": 1.336225915575825
+      "rr": 1.1267806516588006
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 5.115748,
-      "rr": 2.4211680745889876
+      "rr": 2.1144565337617487
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 5.208063000000001,
-      "rr": 4.782512773617657
+      "rr": 4.264104041868184
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 5.2548051875000015,
-      "rr": 5.978140967022077
+      "price": 5.253842687500001,
+      "rr": 5.33013005233522
      }
     ],
     "backtestWinRate": 0.4144144144144144,
@@ -104,16 +208,16 @@
     "chanClassExpectancyR": 0.061270797956984285,
     "invalidation": "K 線收盤跌破 4.9820，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 1.2803770156711365,
-    "changePct": -0.75,
-    "spreadPct": 0.019870839542977324
+    "atrPct": 1.3235377385199043,
+    "changePct": -0.375,
+    "spreadPct": 0.019823570225004142
    }
   ],
   "long-4h": [
    {
     "symbol": "TRUMPUSDT",
     "side": "short",
-    "price": 0.737,
+    "price": 0.739,
     "entryLow": 0.7564,
     "entryHigh": 0.7637355,
     "entryMid": 0.7600677499999999,
@@ -145,26 +249,26 @@
      }
     ],
     "backtestWinRate": 0.5268817204301075,
-    "backtestExpectancyR": 0.4893971707052884,
+    "backtestExpectancyR": 0.4899168710125379,
     "backtestTrades": 93,
-    "scoreBucketExpectancyR": 0.3004335715905913,
-    "chanClassExpectancyR": 0.4510037813276485,
+    "scoreBucketExpectancyR": 0.30093239656611487,
+    "chanClassExpectancyR": 0.45150610352781234,
     "invalidation": "K 線收盤站上 0.7712，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 2.6167861988757535,
-    "changePct": -2.899,
-    "spreadPct": 0.13559322033898316
+    "atrPct": 2.6097042335202034,
+    "changePct": -2.378,
+    "spreadPct": 0.1352265043948615
    },
    {
     "symbol": "STRKUSDT",
     "side": "long",
-    "price": 0.05047,
+    "price": 0.05095,
     "entryLow": 0.04874869999999999,
-    "entryHigh": 0.0496735,
-    "entryMid": 0.049211099999999994,
+    "entryHigh": 0.0499375,
+    "entryMid": 0.0493431,
     "stop": 0.0475735,
     "tp1": 0.06354266,
-    "weightedRr": 12.058173851978538,
+    "weightedRr": 11.082258985081356,
     "cappedWeightedRr": 4.0,
     "takeProfits": [
      {
@@ -172,28 +276,28 @@
       "fraction": 0.4,
       "level": 1,
       "price": 0.06354266,
-      "rr": 8.75156326331219
+      "rr": 8.02416365280288
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.07041888,
-      "rr": 12.950525158768968
+      "rr": 11.90991184448461
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 0.07275419999999999,
-      "rr": 14.37658768930145
+      "rr": 13.229599909584058
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.07863997499999999,
-      "rr": 17.97073461162681
+      "price": 0.078606975,
+      "rr": 16.536999886980077
      }
     ],
     "backtestWinRate": 0.45054945054945056,
@@ -203,66 +307,66 @@
     "chanClassExpectancyR": 1.3069773526104695,
     "invalidation": "K 線收盤跌破 0.0476，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 6.377197203430608,
-    "changePct": 5.321,
-    "spreadPct": 0.019815713861097917
+    "atrPct": 6.317117622318799,
+    "changePct": 5.117,
+    "spreadPct": 0.03928501276762755
    },
    {
-    "symbol": "0GUSDT",
+    "symbol": "ZECUSDT",
     "side": "short",
-    "price": 0.0692,
-    "entryLow": 0.07317299999999999,
-    "entryHigh": 0.07432559999999999,
-    "entryMid": 0.07374929999999999,
-    "stop": 0.07542249999999999,
-    "tp1": 0.06833639999999999,
-    "weightedRr": 3.7710629333014527,
-    "cappedWeightedRr": 3.6082655988524954,
+    "price": 650.5,
+    "entryLow": 681.7250000000001,
+    "entryHigh": 689.2101000000001,
+    "entryMid": 685.4675500000001,
+    "stop": 696.7125000000001,
+    "tp1": 635.0676,
+    "weightedRr": 6.432851680087502,
+    "cappedWeightedRr": 4.0,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
-      "price": 0.06833639999999999,
-      "rr": 3.235058570404016
+      "price": 635.0676,
+      "rr": 4.482007478912759
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
-      "price": 0.0675348,
-      "rr": 3.71414056896963
+      "price": 609.0156,
+      "rr": 6.798780786041735
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
-      "price": 0.0667332,
-      "rr": 4.193222567535253
+      "price": 595.4936100000001,
+      "rr": 8.001275239107319
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.06497917500000001,
-      "rr": 5.241528209419064
+      "price": 573.0001250000001,
+      "rr": 10.001594048884144
      }
     ],
-    "backtestWinRate": 0.38235294117647056,
-    "backtestExpectancyR": 0.2853748440212605,
-    "backtestTrades": 68,
-    "scoreBucketExpectancyR": 0.5586392340507568,
-    "chanClassExpectancyR": 2.8694025527216267,
-    "invalidation": "K 線收盤站上 0.0754，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "backtestWinRate": 0.4805194805194805,
+    "backtestExpectancyR": 0.4795067251238554,
+    "backtestTrades": 77,
+    "scoreBucketExpectancyR": 0.43377104942188305,
+    "chanClassExpectancyR": -0.37808748055971353,
+    "invalidation": "K 線收盤站上 696.71，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 4.221717588769615,
-    "changePct": -6.36,
-    "spreadPct": 0.14461315979754574
+    "atrPct": 2.992203799275283,
+    "changePct": -2.649,
+    "spreadPct": 0.030750307503082025
    },
    {
     "symbol": "PROMUSDT",
     "side": "short",
-    "price": 3.711,
+    "price": 3.7,
     "entryLow": 3.92905,
     "entryHigh": 3.998997,
     "entryMid": 3.9640235,
@@ -294,169 +398,117 @@
      }
     ],
     "backtestWinRate": 0.42857142857142855,
-    "backtestExpectancyR": 0.0519298859985529,
+    "backtestExpectancyR": 0.0887720512453545,
     "backtestTrades": 98,
-    "scoreBucketExpectancyR": -0.0762139426317017,
-    "chanClassExpectancyR": 0.0993423944491086,
+    "scoreBucketExpectancyR": -0.04228009549406918,
+    "chanClassExpectancyR": 0.13647130539507749,
     "invalidation": "K 線收盤站上 4.0646，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 4.744581745390153,
-    "changePct": -2.853,
-    "spreadPct": 0.13471642193183062
+    "atrPct": 4.758687258687258,
+    "changePct": -4.071,
+    "spreadPct": 0.05406866720735939
    },
    {
-    "symbol": "OPUSDT",
+    "symbol": "FETUSDT",
     "side": "short",
-    "price": 0.0603,
-    "entryLow": 0.061085,
-    "entryHigh": 0.0616383,
-    "entryMid": 0.06136165,
-    "stop": 0.0622125,
-    "tp1": 0.0600699,
-    "weightedRr": 2.5130986660398653,
-    "cappedWeightedRr": 2.4914967385555786,
+    "price": 0.0797,
+    "entryLow": 0.081894,
+    "entryHigh": 0.0833166,
+    "entryMid": 0.08260529999999999,
+    "stop": 0.08465500000000001,
+    "tp1": 0.0784566,
+    "weightedRr": 2.44403571254328,
+    "cappedWeightedRr": 2.4440357125432803,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.5,
       "level": 1,
-      "price": 0.0600699,
-      "rr": 1.5181876946582964
+      "price": 0.0784566,
+      "rr": 2.0240523003366153
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
-      "price": 0.0587172,
-      "rr": 3.1080096374214343
+      "price": 0.0775548,
+      "rr": 2.464019124749945
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.2,
       "level": 3,
-      "price": 0.05786635,
-      "rr": 4.108009637421435
+      "price": 0.07550509999999998,
+      "rr": 3.464019124749945
      }
     ],
-    "backtestWinRate": 0.4065934065934066,
-    "backtestExpectancyR": 0.022807011637482943,
-    "backtestTrades": 91,
-    "scoreBucketExpectancyR": 1.7002998333788226,
-    "chanClassExpectancyR": 0.2635483404264917,
-    "invalidation": "K 線收盤站上 0.0622，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "backtestWinRate": 0.6021505376344086,
+    "backtestExpectancyR": 0.5413364184196026,
+    "backtestTrades": 93,
+    "scoreBucketExpectancyR": 0.8497268324496436,
+    "chanClassExpectancyR": -0.010699617802894586,
+    "invalidation": "K 線收盤站上 0.0847，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 2.428334517886755,
-    "changePct": -4.437,
-    "spreadPct": 0.1659751037344446
+    "atrPct": 4.499014160243774,
+    "changePct": -5.68,
+    "spreadPct": 0.12554927809163716
    },
    {
-    "symbol": "ZECUSDT",
+    "symbol": "HBARUSDT",
     "side": "short",
-    "price": 652.3,
-    "entryLow": 681.8210000000001,
-    "entryHigh": 689.2101000000001,
-    "entryMid": 685.5155500000001,
-    "stop": 696.6325,
-    "tp1": 635.0676,
-    "weightedRr": 6.511344883263867,
-    "cappedWeightedRr": 4.0,
+    "price": 0.04654,
+    "entryLow": 0.046702,
+    "entryHigh": 0.046853099999999995,
+    "entryMid": 0.04677755,
+    "stop": 0.0472005,
+    "tp1": 0.04617717,
+    "weightedRr": 2.450552074713337,
+    "cappedWeightedRr": 2.361033219056637,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
-      "price": 635.0676,
-      "rr": 4.5379308173555
+      "price": 0.04617717,
+      "rr": 1.4195058517555266
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
-      "price": 609.0156,
-      "rr": 6.881379335159401
+      "price": 0.04591164,
+      "rr": 2.0473105568034233
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
-      "price": 595.4936100000001,
-      "rr": 8.097719248534911
+      "price": 0.04513008,
+      "rr": 3.8951885565669975
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 572.9881250000001,
-      "rr": 10.122149060668642
+      "price": 0.04470713,
+      "rr": 4.895188556566997
      }
     ],
-    "backtestWinRate": 0.4805194805194805,
-    "backtestExpectancyR": 0.4795067251238554,
-    "backtestTrades": 77,
-    "scoreBucketExpectancyR": 0.43377104942188305,
-    "chanClassExpectancyR": -0.37808748055971353,
-    "invalidation": "K 線收盤站上 696.63，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "backtestWinRate": 0.4871794871794872,
+    "backtestExpectancyR": 0.3618947087531343,
+    "backtestTrades": 78,
+    "scoreBucketExpectancyR": 0.26071976234269406,
+    "chanClassExpectancyR": 0.12662743141996394,
+    "invalidation": "K 線收盤站上 0.0472，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 2.948906068636254,
-    "changePct": -2.277,
-    "spreadPct": 0.015329194450835096
-   },
-   {
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "price": 45861.29,
-    "entryLow": 46007.162,
-    "entryHigh": 46139.26455,
-    "entryMid": 46073.213275,
-    "stop": 46464.70175,
-    "tp1": 45740.52846,
-    "weightedRr": 4.945892297021025,
-    "cappedWeightedRr": 2.7399178634824457,
-    "takeProfits": [
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.4,
-      "level": 1,
-      "price": 45740.52846,
-      "rr": 0.8497946587061138
-     },
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.3,
-      "level": 2,
-      "price": 43833.8928,
-      "rr": 5.720016342754433
-     },
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.2,
-      "level": 3,
-      "price": 42592.014,
-      "rr": 8.892213940653079
-     },
-     {
-      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.1,
-      "level": 4,
-      "price": 41721.714181250005,
-      "rr": 11.115267425816343
-     }
-    ],
-    "backtestWinRate": 0.5217391304347826,
-    "backtestExpectancyR": 0.33911624189578543,
-    "backtestTrades": 46,
-    "scoreBucketExpectancyR": 0.09383470175958876,
-    "chanClassExpectancyR": 0.14581147115295537,
-    "invalidation": "K 線收盤站上 46,465，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
-    "tier": "major",
-    "atrPct": 1.7397289584683329,
-    "changePct": -1.28,
-    "spreadPct": 2.180487926046848e-05
+    "atrPct": 1.8448032414512847,
+    "changePct": -2.677,
+    "spreadPct": 0.0214892016761494
    },
    {
     "symbol": "XRPUSDT",
     "side": "short",
-    "price": 0.7698,
+    "price": 0.7706,
     "entryLow": 0.781273,
     "entryHigh": 0.786213,
     "entryMid": 0.7837430000000001,
@@ -501,49 +553,49 @@
     "chanClassExpectancyR": -0.1615938529083798,
     "invalidation": "K 線收盤站上 0.7918，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "major",
-    "atrPct": 1.7713320714100131,
-    "changePct": -1.459,
-    "spreadPct": 0.012991230919128157
+    "atrPct": 1.7694931593192686,
+    "changePct": -1.357,
+    "spreadPct": 0.012976059170842796
    },
    {
     "symbol": "AVAXUSDT",
     "side": "short",
-    "price": 5.942,
-    "entryLow": 5.96135,
+    "price": 5.944,
+    "entryLow": 5.9624500000000005,
     "entryHigh": 5.979015,
-    "entryMid": 5.9701825,
+    "entryMid": 5.9707325,
     "stop": 6.018800000000001,
     "tp1": 5.824125,
-    "weightedRr": 4.994235871856769,
-    "cappedWeightedRr": 3.6016866354707466,
+    "weightedRr": 5.06310942944816,
+    "cappedWeightedRr": 3.6200135226504355,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 5.824125,
-      "rr": 3.004216588676867
+      "rr": 3.050033806626089
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 5.705388,
-      "rr": 5.446485319072274
+      "rr": 5.52024756852342
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 5.647272,
-      "rr": 6.641857355890278
+      "rr": 6.729297342279073
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 5.566544375,
-      "rr": 8.302321694862842
+      "price": 5.566406875,
+      "rr": 8.411621677848837
      }
     ],
     "backtestWinRate": 0.5393258426966292,
@@ -553,68 +605,113 @@
     "chanClassExpectancyR": 0.23059619263378345,
     "invalidation": "K 線收盤站上 6.0188，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "major",
-    "atrPct": 1.625234408808962,
-    "changePct": -1.345,
-    "spreadPct": 0.016827934371046627
+    "atrPct": 1.6246875600845985,
+    "changePct": -1.213,
+    "spreadPct": 0.016825103053761822
    }
   ],
   "long-1d": [
    {
     "symbol": "STRKUSDT",
     "side": "long",
-    "price": 0.05047,
+    "price": 0.05093,
     "entryLow": 0.04801796999999999,
-    "entryHigh": 0.049345,
-    "entryMid": 0.048681485,
+    "entryHigh": 0.049598,
+    "entryMid": 0.048807985,
     "stop": 0.0453605,
-    "tp1": 0.0507982,
-    "weightedRr": 3.026989093597234,
-    "cappedWeightedRr": 2.5440965556905573,
+    "tp1": 0.06073828,
+    "weightedRr": 5.136518759327452,
+    "cappedWeightedRr": 3.784231693538913,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
-      "price": 0.0507982,
-      "rr": 0.6373756581255279
+      "price": 0.06073828,
+      "rr": 3.460579233847283
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
-      "price": 0.06073828,
-      "rr": 3.63048764146782
+      "price": 0.06587798,
+      "rr": 4.951434161424924
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
-      "price": 0.06587798,
-      "rr": 5.178130885866698
+      "price": 0.072854,
+      "rr": 6.974944053418652
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.07017710375,
-      "rr": 6.472663607333369
+      "price": 0.07886550375000001,
+      "rr": 8.718680066773318
      }
     ],
     "backtestWinRate": 0.4722222222222222,
     "backtestExpectancyR": 0.33516346766494,
     "backtestTrades": 36,
-    "scoreBucketExpectancyR": 0.14941652579703965,
+    "scoreBucketExpectancyR": 0.4496394762588298,
     "chanClassExpectancyR": 0.39635707737114306,
     "invalidation": "K 線收盤跌破 0.0454，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 14.772566446828389,
-    "changePct": 5.321,
-    "spreadPct": 0.019815713861097917
+    "atrPct": 14.639140557067124,
+    "changePct": 5.075,
+    "spreadPct": 0.019636720667654515
+   },
+   {
+    "symbol": "LISTAUSDT",
+    "side": "long",
+    "price": 0.1007,
+    "entryLow": 0.0814814,
+    "entryHigh": 0.085771,
+    "entryMid": 0.0836262,
+    "stop": 0.07775750000000001,
+    "tp1": 0.12514920000000002,
+    "weightedRr": 8.663695537342186,
+    "cappedWeightedRr": 4.0,
+    "takeProfits": [
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.5,
+      "level": 1,
+      "price": 0.12514920000000002,
+      "rr": 7.075331845212753
+     },
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 0.1383228,
+      "rr": 9.3200538449742
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 0.15199695,
+      "rr": 11.65006730621775
+     }
+    ],
+    "backtestWinRate": 0.42592592592592593,
+    "backtestExpectancyR": 0.014462203234938808,
+    "backtestTrades": 54,
+    "scoreBucketExpectancyR": 0.05320472635871438,
+    "chanClassExpectancyR": 0.10047588065458682,
+    "invalidation": "K 線收盤跌破 0.0778，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
+    "tier": "small",
+    "atrPct": 10.334799262306706,
+    "changePct": 5.666,
+    "spreadPct": 0.19860973187686765
    },
    {
     "symbol": "PROMUSDT",
     "side": "short",
-    "price": 3.711,
+    "price": 3.701,
     "entryLow": 4.5221800000000005,
     "entryHigh": 4.682313000000001,
     "entryMid": 4.602246500000001,
@@ -646,55 +743,55 @@
      }
     ],
     "backtestWinRate": 0.4426229508196721,
-    "backtestExpectancyR": 0.0726455599331916,
+    "backtestExpectancyR": 0.08344240956837949,
     "backtestTrades": 61,
-    "scoreBucketExpectancyR": 0.547733474544427,
-    "chanClassExpectancyR": 0.1310511192911415,
+    "scoreBucketExpectancyR": 0.5565837709413364,
+    "chanClassExpectancyR": 0.14217542302984937,
     "invalidation": "K 線收盤站上 4.8243，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 10.574739192362474,
-    "changePct": -2.853,
-    "spreadPct": 0.13471642193183062
+    "atrPct": 10.603311846219166,
+    "changePct": -4.094,
+    "spreadPct": 0.08109203946479561
    },
    {
     "symbol": "CKBUSDT",
     "side": "long",
-    "price": 0.001416,
+    "price": 0.001415,
     "entryLow": 0.001405404,
-    "entryHigh": 0.0014106,
-    "entryMid": 0.0014080019999999998,
+    "entryHigh": 0.00141005,
+    "entryMid": 0.001407727,
     "stop": 0.001340525,
     "tp1": 0.001465064,
-    "weightedRr": 4.687846970078709,
-    "cappedWeightedRr": 2.4308934896335095,
+    "weightedRr": 4.711224740335096,
+    "cappedWeightedRr": 2.438794976339985,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 0.001465064,
-      "rr": 0.8456511107488514
+      "rr": 0.8532037736972058
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.001608776,
-      "rr": 2.9754434844465623
+      "rr": 2.991711556203675
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 0.00212574,
-      "rr": 10.636779939831383
+      "rr": 10.684399273831112
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.0023051745000000003,
-      "rr": 13.295974924789231
+      "price": 0.00230524325,
+      "rr": 13.355499092288891
      }
     ],
     "backtestWinRate": 0.44642857142857145,
@@ -704,20 +801,20 @@
     "chanClassExpectancyR": 0.07509039983430499,
     "invalidation": "K 線收盤跌破 0.0013，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 12.807707828894277,
-    "changePct": 0.783,
-    "spreadPct": 0.14124293785311076
+    "atrPct": 12.81675921251894,
+    "changePct": 0.497,
+    "spreadPct": 0.1411432604093189
    },
    {
     "symbol": "ZECUSDT",
     "side": "short",
-    "price": 652.3,
-    "entryLow": 794.4848,
+    "price": 648.1,
+    "entryLow": 794.3618,
     "entryHigh": 816.94224,
-    "entryMid": 805.71352,
-    "stop": 837.156,
+    "entryMid": 805.65202,
+    "stop": 837.2585,
     "tp1": 594.7872,
-    "weightedRr": 7.48373942513442,
+    "weightedRr": 7.44514771021638,
     "cappedWeightedRr": 4.0,
     "takeProfits": [
      {
@@ -725,21 +822,21 @@
       "fraction": 0.5,
       "level": 1,
       "price": 594.7872,
-      "rr": 6.708323262032781
+      "rr": 6.671569247825123
      },
      {
       "basis": "結構位不足，R 倍數目標（不硬湊結構位）",
       "fraction": 0.3,
       "level": 2,
-      "price": 569.6332160000001,
-      "rr": 7.50832326203278
+      "price": 569.5020159999999,
+      "rr": 7.4715692478251245
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.2,
       "level": 3,
-      "price": 510.61314,
-      "rr": 9.385404077540976
+      "price": 510.4645149999999,
+      "rr": 9.339461559781403
      }
     ],
     "backtestWinRate": 0.5306122448979592,
@@ -747,103 +844,44 @@
     "backtestTrades": 49,
     "scoreBucketExpectancyR": -0.12352729833102868,
     "chanClassExpectancyR": -1.032255442683062,
-    "invalidation": "K 線收盤站上 837.16，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "invalidation": "K 線收盤站上 837.26，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 8.495652745231165,
-    "changePct": -2.277,
-    "spreadPct": 0.015329194450835096
-   },
-   {
-    "symbol": "ZKUSDT",
-    "side": "long",
-    "price": 0.00709,
-    "entryLow": 0.006376369999999999,
-    "entryHigh": 0.0065839,
-    "entryMid": 0.006480135,
-    "stop": 0.006182000000000001,
-    "tp1": 0.00746504,
-    "weightedRr": 4.569475657001042,
-    "cappedWeightedRr": 3.6731665185234976,
-    "takeProfits": [
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.4,
-      "level": 1,
-      "price": 0.00746504,
-      "rr": 3.3035537592030595
-     },
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.3,
-      "level": 2,
-      "price": 0.00762472,
-      "rr": 3.8391500494742465
-     },
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.2,
-      "level": 3,
-      "price": 0.00840316,
-      "rr": 6.450181964546288
-     },
-     {
-      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.1,
-      "level": 4,
-      "price": 0.00888391625,
-      "rr": 8.062727455682861
-     }
-    ],
-    "backtestWinRate": 0.4864864864864865,
-    "backtestExpectancyR": 0.304806151509184,
-    "backtestTrades": 37,
-    "scoreBucketExpectancyR": 0.794397330726437,
-    "chanClassExpectancyR": 0.1911073421524685,
-    "invalidation": "K 線收盤跌破 0.0062，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
-    "tier": "small",
-    "atrPct": 7.183155349586945,
-    "changePct": 15.285,
-    "spreadPct": 0.28169014084507116
+    "atrPct": 8.595895695108783,
+    "changePct": -3.023,
+    "spreadPct": 0.01543090810894572
    },
    {
     "symbol": "VETUSDT",
     "side": "long",
-    "price": 0.004548,
+    "price": 0.004582,
     "entryLow": 0.004521517,
-    "entryHigh": 0.00453405,
-    "entryMid": 0.0045277835,
+    "entryHigh": 0.00455275,
+    "entryMid": 0.0045371335,
     "stop": 0.00441525,
-    "tp1": 0.00457084,
-    "weightedRr": 2.341022117858227,
-    "cappedWeightedRr": 2.0158988212398925,
+    "tp1": 0.004776428,
+    "weightedRr": 3.3224449987077715,
+    "cappedWeightedRr": 2.981652561667491,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.4,
+      "fraction": 0.5,
       "level": 1,
-      "price": 0.00457084,
-      "rr": 0.38261051153655806
+      "price": 0.004776428,
+      "rr": 1.963305123334982
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
-      "price": 0.004776428,
-      "rr": 2.209515388750898
-     },
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.2,
-      "level": 3,
       "price": 0.005055868,
-      "rr": 4.692687066517952
+      "rr": 4.255986249164146
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.1,
-      "level": 4,
-      "price": 0.005187889124999999,
-      "rr": 5.865858833147437
+      "fraction": 0.2,
+      "level": 3,
+      "price": 0.005185551625,
+      "rr": 5.3199828114551835
      }
     ],
     "backtestWinRate": 0.42105263157894735,
@@ -853,14 +891,14 @@
     "chanClassExpectancyR": 0.080907402547164,
     "invalidation": "K 線收盤跌破 0.0044，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 6.392134690287725,
-    "changePct": 0.664,
-    "spreadPct": 0.06598482349058685
+    "atrPct": 6.344702874602483,
+    "changePct": 1.642,
+    "spreadPct": 0.06558093780741935
    },
    {
     "symbol": "ICPUSDT",
     "side": "short",
-    "price": 1.462,
+    "price": 1.464,
     "entryLow": 1.5567300000000002,
     "entryHigh": 1.5944040000000002,
     "entryMid": 1.5755670000000002,
@@ -892,55 +930,55 @@
      }
     ],
     "backtestWinRate": 0.375,
-    "backtestExpectancyR": 0.07371589241985389,
+    "backtestExpectancyR": 0.0588837234456353,
     "backtestTrades": 56,
-    "scoreBucketExpectancyR": 0.1912893251431144,
-    "chanClassExpectancyR": -0.42620994761075254,
+    "scoreBucketExpectancyR": 0.1773485341019226,
+    "chanClassExpectancyR": -0.4450805924451032,
     "invalidation": "K 線收盤站上 1.6287，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 6.395348837209304,
-    "changePct": -4.194,
-    "spreadPct": 0.06842285323297227
+    "atrPct": 6.386612021857925,
+    "changePct": -4.063,
+    "spreadPct": 0.13661202185792362
    },
    {
     "symbol": "HBARUSDT",
     "side": "short",
-    "price": 0.04666,
-    "entryLow": 0.0476882,
+    "price": 0.04649,
+    "entryLow": 0.047685799999999993,
     "entryHigh": 0.04857138,
-    "entryMid": 0.04812979,
-    "stop": 0.0493965,
+    "entryMid": 0.04812859,
+    "stop": 0.0493985,
     "tp1": 0.04591164,
-    "weightedRr": 3.8618387397273337,
-    "cappedWeightedRr": 2.8885277608923943,
+    "weightedRr": 3.851138860234193,
+    "cappedWeightedRr": 2.883611437030972,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 0.04591164,
-      "rr": 1.7511111461976354
+      "rr": 1.74575363608445
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.04395774,
-      "rr": 3.293611008044466
+      "rr": 3.2843666086573062
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 0.03965916,
-      "rr": 6.687110704107505
+      "rr": 6.669315148317602
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.0375415025,
-      "rr": 8.358888380134383
+      "price": 0.0375418025,
+      "rr": 8.336643935397003
      }
     ],
     "backtestWinRate": 0.3953488372093023,
@@ -950,9 +988,9 @@
     "chanClassExpectancyR": -0.04215428003643581,
     "invalidation": "K 線收盤站上 0.0494，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 4.754760884207947,
-    "changePct": -2.303,
-    "spreadPct": 0.021433929911055753
+    "atrPct": 4.784439049872477,
+    "changePct": -2.781,
+    "spreadPct": 0.02150306418665318
    },
    {
     "symbol": "OPUSDT",
@@ -996,117 +1034,13 @@
     "invalidation": "K 線收盤站上 0.0689，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
     "atrPct": 6.064913527600092,
-    "changePct": -4.437,
-    "spreadPct": 0.1659751037344446
-   },
-   {
-    "symbol": "EGLDUSDT",
-    "side": "long",
-    "price": 2.604,
-    "entryLow": 2.4744719999999996,
-    "entryHigh": 2.5446,
-    "entryMid": 2.509536,
-    "stop": 2.3828,
-    "tp1": 3.009968,
-    "weightedRr": 7.0589879750031725,
-    "cappedWeightedRr": 3.9794470395152173,
-    "takeProfits": [
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.4,
-      "level": 1,
-      "price": 3.009968,
-      "rr": 3.948617598788043
-     },
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.3,
-      "level": 2,
-      "price": 3.5708439999999997,
-      "rr": 8.374163615705104
-     },
-     {
-      "basis": "結構壓力位下方，到價先落袋",
-      "fraction": 0.2,
-      "level": 3,
-      "price": 3.666652,
-      "rr": 9.130128771619766
-     },
-     {
-      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.1,
-      "level": 4,
-      "price": 3.955931,
-      "rr": 11.412660964524708
-     }
-    ],
-    "backtestWinRate": 0.380952380952381,
-    "backtestExpectancyR": 0.039080128988473,
-    "backtestTrades": 63,
-    "scoreBucketExpectancyR": -0.0468444097542639,
-    "chanClassExpectancyR": -1.0360609296720589,
-    "invalidation": "K 線收盤跌破 2.3828，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
-    "tier": "small",
-    "atrPct": 9.787140662716698,
-    "changePct": -11.997,
-    "spreadPct": 0.07677543186179576
-   },
-   {
-    "symbol": "BTCUSDT",
-    "side": "short",
-    "price": 45861.3,
-    "entryLow": 46588.815,
-    "entryHigh": 47430.522,
-    "entryMid": 47009.6685,
-    "stop": 48283.78575,
-    "tp1": 45740.52846,
-    "weightedRr": 2.993343440723364,
-    "cappedWeightedRr": 2.6386057217261554,
-    "takeProfits": [
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.4,
-      "level": 1,
-      "price": 45740.52846,
-      "rr": 0.9960936012757032
-     },
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.3,
-      "level": 2,
-      "price": 42592.014,
-      "rr": 3.4672276040529133
-     },
-     {
-      "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.2,
-      "level": 3,
-      "price": 40914.53574,
-      "rr": 4.783808366145256
-     },
-     {
-      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.1,
-      "level": 4,
-      "price": 39390.75255,
-      "rr": 5.979760457681571
-     }
-    ],
-    "backtestWinRate": 0.48,
-    "backtestExpectancyR": 0.2185511776889058,
-    "backtestTrades": 50,
-    "scoreBucketExpectancyR": -0.3533703015559934,
-    "chanClassExpectancyR": 0.4032476776514375,
-    "invalidation": "K 線收盤站上 48,284，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
-    "tier": "major",
-    "atrPct": 5.020016876974703,
-    "changePct": -1.28,
-    "spreadPct": 2.180487926046848e-05
+    "changePct": -4.134,
+    "spreadPct": 0.16570008285004617
    },
    {
     "symbol": "LUNCUSDT",
     "side": "short",
-    "price": 3.679e-05,
+    "price": 3.676e-05,
     "entryLow": 3.86449e-05,
     "entryHigh": 3.939057e-05,
     "entryMid": 3.9017735e-05,
@@ -1151,49 +1085,101 @@
     "chanClassExpectancyR": 0.7860142056364909,
     "invalidation": "K 線收盤站上 0.0000，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 5.080961441385472,
-    "changePct": -1.71,
-    "spreadPct": 0.05434782608696521
+    "atrPct": 5.08510803668584,
+    "changePct": -1.842,
+    "spreadPct": 0.054481067828938155
+   },
+   {
+    "symbol": "EGLDUSDT",
+    "side": "long",
+    "price": 2.592,
+    "entryLow": 2.4744719999999996,
+    "entryHigh": 2.5380000000000003,
+    "entryMid": 2.506236,
+    "stop": 2.382375,
+    "tp1": 3.009968,
+    "weightedRr": 7.250146535229021,
+    "cappedWeightedRr": 4.0,
+    "takeProfits": [
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.4,
+      "level": 1,
+      "price": 3.009968,
+      "rr": 4.066913717796572
+     },
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 3.5708439999999997,
+      "rr": 8.595183310323684
+     },
+     {
+      "basis": "結構壓力位下方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 3.666652,
+      "rr": 9.368695553887036
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.1,
+      "level": 4,
+      "price": 3.956756,
+      "rr": 11.710869442358794
+     }
+    ],
+    "backtestWinRate": 0.380952380952381,
+    "backtestExpectancyR": 0.030538736123836865,
+    "backtestTrades": 63,
+    "scoreBucketExpectancyR": -0.05475976679069161,
+    "chanClassExpectancyR": -1.0455727880096637,
+    "invalidation": "K 線收盤跌破 2.3824，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
+    "tier": "small",
+    "atrPct": 9.87929894179894,
+    "changePct": -14.314,
+    "spreadPct": 0.1157184185149342
    },
    {
     "symbol": "SUIUSDT",
     "side": "short",
-    "price": 0.58,
-    "entryLow": 0.58531,
+    "price": 0.5812,
+    "entryLow": 0.58597,
     "entryHigh": 0.5912082,
-    "entryMid": 0.5882590999999999,
+    "entryMid": 0.5885891,
     "stop": 0.6023499999999999,
     "tp1": 0.5625228,
-    "weightedRr": 4.371971804497928,
-    "cappedWeightedRr": 3.130579310051165,
+    "weightedRr": 4.501396529296787,
+    "cappedWeightedRr": 3.157691720745011,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 0.5625228,
-      "rr": 1.8264482751279123
+      "rr": 1.8942293018625271
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.5139258,
-      "rr": 5.275269855012799
+      "rr": 5.425757036240375
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 0.498996,
-      "rr": 6.334804732132072
+      "rr": 6.5107006082451155
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.476680225,
-      "rr": 7.918505915165091
+      "price": 0.476597725,
+      "rr": 8.138375760306396
      }
     ],
     "backtestWinRate": 0.5111111111111111,
@@ -1203,87 +1189,94 @@
     "chanClassExpectancyR": 0.7793490440358273,
     "invalidation": "K 線收盤站上 0.6023，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 5.197044334975367,
-    "changePct": -2.554,
-    "spreadPct": 0.017239893112660803
+    "atrPct": 5.186314030085535,
+    "changePct": -1.957,
+    "spreadPct": 0.017207261464355156
    },
    {
     "symbol": "BCHUSDT",
     "side": "short",
-    "price": 180.6,
-    "entryLow": 185.08,
+    "price": 180,
+    "entryLow": 185.065,
     "entryHigh": 188.61120000000005,
-    "entryMid": 186.8456,
-    "stop": 191.9,
-    "tp1": 180.2598,
-    "weightedRr": 2.3256924659702527,
-    "cappedWeightedRr": 2.3256924659702527,
+    "entryMid": 186.8381,
+    "stop": 191.9125,
+    "tp1": 179.0574,
+    "weightedRr": 3.878998009616881,
+    "cappedWeightedRr": 2.693920463503067,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
-      "fraction": 0.5,
+      "fraction": 0.4,
       "level": 1,
-      "price": 180.2598,
-      "rr": 1.3029835390946547
+      "price": 179.0574,
+      "rr": 1.5333241368437562
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 171.9432,
-      "rr": 2.9484013928458506
+      "rr": 2.9353026958852144
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 149.5986,
+      "rr": 7.3387001418886575
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
-      "fraction": 0.2,
-      "level": 3,
-      "price": 166.8888,
-      "rr": 3.9484013928458506
+      "fraction": 0.1,
+      "level": 4,
+      "price": 140.288725,
+      "rr": 9.173375177360825
      }
     ],
     "backtestWinRate": 0.4057971014492754,
-    "backtestExpectancyR": 0.0018965966123270597,
+    "backtestExpectancyR": 0.0016124178523299558,
     "backtestTrades": 69,
-    "scoreBucketExpectancyR": -0.2489062632274388,
-    "chanClassExpectancyR": -1.064981817721353,
-    "invalidation": "K 線收盤站上 191.90，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "scoreBucketExpectancyR": -0.24920850344772325,
+    "chanClassExpectancyR": -1.065503418238274,
+    "invalidation": "K 線收盤站上 191.91，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 4.904287296313877,
-    "changePct": -1.095,
-    "spreadPct": 0.055386319579060816
+    "atrPct": 4.940476190476193,
+    "changePct": -1.153,
+    "spreadPct": 0.05554012774229065
    },
    {
     "symbol": "WLDUSDT",
     "side": "long",
-    "price": 0.2419,
+    "price": 0.2402,
     "entryLow": 0.233233,
-    "entryHigh": 0.237895,
-    "entryMid": 0.235564,
+    "entryHigh": 0.23696,
+    "entryMid": 0.2350965,
     "stop": 0.2266225,
     "tp1": 0.25269359999999996,
-    "weightedRr": 2.383615724431024,
-    "cappedWeightedRr": 2.383615724431024,
+    "weightedRr": 2.5592518291243844,
+    "cappedWeightedRr": 2.5592518291243844,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.5,
       "level": 1,
       "price": 0.25269359999999996,
-      "rr": 1.9157412067326496
+      "rr": 2.0765990087325954
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.257484,
-      "rr": 2.4514902421293985
+      "rr": 2.6419046495161735
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.2,
       "level": 3,
-      "price": 0.2664255,
-      "rr": 3.4514902421293985
+      "price": 0.26595799999999997,
+      "rr": 3.6419046495161735
      }
     ],
     "backtestWinRate": 0.4390243902439024,
@@ -1293,20 +1286,20 @@
     "chanClassExpectancyR": -0.7893437659685826,
     "invalidation": "K 線收盤跌破 0.2266，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 7.53262859505108,
-    "changePct": -5.174,
-    "spreadPct": 0.041347942939845665
+    "atrPct": 7.585940287855355,
+    "changePct": -5.582,
+    "spreadPct": 0.04164064126587091
    },
    {
     "symbol": "UNIUSDT",
     "side": "long",
-    "price": 4.462,
+    "price": 4.451,
     "entryLow": 4.369365,
-    "entryHigh": 4.41835,
-    "entryMid": 4.3938575,
+    "entryHigh": 4.4123,
+    "entryMid": 4.3908325,
     "stop": 4.2773,
     "tp1": 4.922136,
-    "weightedRr": 5.936845441091312,
+    "weightedRr": 6.122339308127638,
     "cappedWeightedRr": 4.0,
     "takeProfits": [
      {
@@ -1314,28 +1307,28 @@
       "fraction": 0.4,
       "level": 1,
       "price": 4.922136,
-      "rr": 4.532342406108577
+      "rr": 4.679748089754042
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 5.012954,
-      "rr": 5.3115114857473795
+      "rr": 5.4796776253495745
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 5.301376,
-      "rr": 7.786015485918977
+      "rr": 8.020113183449688
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 5.528255625,
-      "rr": 9.732519357398717
+      "price": 5.529011875,
+      "rr": 10.025141479312108
      }
     ],
     "backtestWinRate": 0.3888888888888889,
@@ -1345,49 +1338,153 @@
     "chanClassExpectancyR": -1.034739987821546,
     "invalidation": "K 線收盤跌破 4.2773，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 5.6156752257155675,
-    "changePct": 0.09,
-    "spreadPct": 0.022413986327455917
+    "atrPct": 5.6295535513688755,
+    "changePct": 0.248,
+    "spreadPct": 0.02245929253229273
+   },
+   {
+    "symbol": "BTCUSDT",
+    "side": "short",
+    "price": 45989.69,
+    "entryLow": 46659.4295,
+    "entryHigh": 47430.522,
+    "entryMid": 47044.97575,
+    "stop": 48283.78575,
+    "tp1": 45740.52846,
+    "weightedRr": 3.1078700077089954,
+    "cappedWeightedRr": 2.6995579959800047,
+    "takeProfits": [
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.4,
+      "level": 1,
+      "price": 45740.52846,
+      "rr": 1.0529841460756624
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 42592.014,
+      "rr": 3.5945477918324658
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 40914.53574,
+      "rr": 4.948652343781511
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.1,
+      "level": 4,
+      "price": 39381.9257375,
+      "rr": 6.185815429726888
+     }
+    ],
+    "backtestWinRate": 0.48,
+    "backtestExpectancyR": 0.2185511776889058,
+    "backtestTrades": 50,
+    "scoreBucketExpectancyR": -0.3533703015559934,
+    "chanClassExpectancyR": 0.4032476776514375,
+    "invalidation": "K 線收盤站上 48,284，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "tier": "major",
+    "atrPct": 5.006002432284278,
+    "changePct": -0.984,
+    "spreadPct": 2.1744001552437585e-05
+   },
+   {
+    "symbol": "SOLUSDT",
+    "side": "short",
+    "price": 59.13,
+    "entryLow": 61.9776,
+    "entryHigh": 63.20673,
+    "entryMid": 62.592165,
+    "stop": 64.34700000000001,
+    "tp1": 56.07192,
+    "weightedRr": 5.055528938618143,
+    "cappedWeightedRr": 3.886235458034511,
+    "takeProfits": [
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.4,
+      "level": 1,
+      "price": 56.07192,
+      "rr": 3.7155886450862767
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.3,
+      "level": 2,
+      "price": 53.07594,
+      "rr": 5.422860268914153
+     },
+     {
+      "basis": "結構支撐位上方，到價先落袋",
+      "fraction": 0.2,
+      "level": 3,
+      "price": 52.104,
+      "rr": 5.976724307413495
+     },
+     {
+      "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
+      "fraction": 0.1,
+      "level": 4,
+      "price": 49.48195875,
+      "rr": 7.470905384266869
+     }
+    ],
+    "backtestWinRate": 0.5,
+    "backtestExpectancyR": 0.07456652048841554,
+    "backtestTrades": 54,
+    "scoreBucketExpectancyR": -0.08696637419026196,
+    "chanClassExpectancyR": -0.3713535859176982,
+    "invalidation": "K 線收盤站上 64.35，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
+    "tier": "major",
+    "atrPct": 5.204029861564108,
+    "changePct": -0.672,
+    "spreadPct": 0.016913319238909288
    },
    {
     "symbol": "BNBUSDT",
     "side": "short",
-    "price": 447.1,
-    "entryLow": 451.8385,
+    "price": 447.6,
+    "entryLow": 452.1135,
     "entryHigh": 457.17237,
-    "entryMid": 454.505435,
+    "entryMid": 454.642935,
     "stop": 463.6555,
     "tp1": 433.9662,
-    "weightedRr": 4.085058671714364,
-    "cappedWeightedRr": 3.2978836762361823,
+    "weightedRr": 4.16302016961872,
+    "cappedWeightedRr": 3.3176848100401974,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 433.9662,
-      "rr": 2.2447091905904553
+      "rr": 2.2942120251004936
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 416.94222,
-      "rr": 4.105240235998332
+      "rr": 4.1831282215440035
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 399.4473,
-      "rr": 6.017239768242099
+      "rr": 6.1242981326625285
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 385.68276625,
-      "rr": 7.521549710302623
+      "price": 385.64839125,
+      "rr": 7.655372665828162
      }
     ],
     "backtestWinRate": 0.4166666666666667,
@@ -1397,49 +1494,49 @@
     "chanClassExpectancyR": -0.607803101928203,
     "invalidation": "K 線收盤站上 463.66，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "major",
-    "atrPct": 3.850528804677763,
-    "changePct": -0.755,
-    "spreadPct": 0.02236886254334476
+    "atrPct": 3.8462274990425103,
+    "changePct": -0.644,
+    "spreadPct": 0.022338880822063197
    },
    {
     "symbol": "INJUSDT",
     "side": "short",
-    "price": 5.032,
-    "entryLow": 5.0626,
+    "price": 5.033,
+    "entryLow": 5.06315,
     "entryHigh": 5.0949,
-    "entryMid": 5.078749999999999,
+    "entryMid": 5.079025,
     "stop": 5.218,
     "tp1": 4.7875559999999995,
-    "weightedRr": 2.933755116696577,
-    "cappedWeightedRr": 2.866333931777368,
+    "weightedRr": 2.9413412484259704,
+    "cappedWeightedRr": 2.8729951430113285,
     "takeProfits": [
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 4.7875559999999995,
-      "rr": 2.0911597845601353
+      "rr": 2.097276488577079
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 4.663308,
-      "rr": 2.9834254937163234
+      "rr": 2.991307789170707
      },
      {
       "basis": "結構支撐位上方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 4.5671159999999995,
-      "rr": 3.6742118491920857
+      "rr": 3.6834610541464223
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 4.427865999999999,
-      "rr": 4.674211849192086
+      "price": 4.428140999999999,
+      "rr": 4.683461054146423
      }
     ],
     "backtestWinRate": 0.5625,
@@ -1449,49 +1546,49 @@
     "chanClassExpectancyR": -1.0267627026889294,
     "invalidation": "K 線收盤站上 5.2180，做空情境失效；或價格未反彈至壓力直接下跌，本計畫不追空。",
     "tier": "small",
-    "atrPct": 6.123665682489214,
-    "changePct": -0.75,
-    "spreadPct": 0.019870839542977324
+    "atrPct": 6.133802617013428,
+    "changePct": -0.671,
+    "spreadPct": 0.019866891824763
    },
    {
     "symbol": "LUNAUSDT",
     "side": "long",
-    "price": 0.02813,
+    "price": 0.02768,
     "entryLow": 0.025125099999999997,
-    "entryHigh": 0.0259193,
-    "entryMid": 0.0255222,
-    "stop": 0.02441725,
+    "entryHigh": 0.0259295,
+    "entryMid": 0.0255273,
+    "stop": 0.02440875,
     "tp1": 0.0287424,
-    "weightedRr": 5.001353002398313,
-    "cappedWeightedRr": 3.5657360061541277,
+    "weightedRr": 4.935870099682627,
+    "cappedWeightedRr": 3.5497385007375626,
     "takeProfits": [
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.4,
       "level": 1,
       "price": 0.0287424,
-      "rr": 2.9143400153853194
+      "rr": 2.874346251843906
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.3,
       "level": 2,
       "price": 0.031836199999999995,
-      "rr": 5.714285714285728
+      "rr": 5.6402485360511365
      },
      {
       "basis": "結構壓力位下方，到價先落袋",
       "fraction": 0.2,
       "level": 3,
       "price": 0.032734400000000004,
-      "rr": 6.527173175256822
+      "rr": 6.443252425014535
      },
      {
       "basis": "延伸段目標（前一目標外加至少 1R，留倉位吃趨勢延伸）",
       "fraction": 0.1,
       "level": 4,
-      "price": 0.034537450000000004,
-      "rr": 8.158966469071027
+      "price": 0.034536175,
+      "rr": 8.054065531268167
      }
     ],
     "backtestWinRate": 0.3620689655172414,
@@ -1501,9 +1598,9 @@
     "chanClassExpectancyR": 1.4650076043127849,
     "invalidation": "K 線收盤跌破 0.0244，做多情境失效；或價格未回踩支撐直接上攻，本計畫不追價。",
     "tier": "small",
-    "atrPct": 6.934640190950179,
-    "changePct": 1.662,
-    "spreadPct": 0.03558085749866427
+    "atrPct": 7.135115606936415,
+    "changePct": 0.145,
+    "spreadPct": 0.036120642947442994
    }
   ]
  }
